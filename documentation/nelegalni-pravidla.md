@@ -2,9 +2,13 @@
 
 ## Frakční Pravidla
 
-### 1. Schválení frakce
+### 1. Schválená frakce
 
 * Každá frakce musí být schválena Faction Maintainer týmem.
+* Každý člen musí mít WhiteList.&#x20;
+* Na Frakčních Discord serverech musí mít každý člen nastavený IC jméno.
+* Počet členů nesmí obsahovat víc aktivních členů než je povoleno.\
+  Příklad:  Mám frakci Cartel a mám 25 členů z toho mi 6 už neerpí ale nechci je vyhodit, tak jim dám roli in inactive a ostatní budoum mít roli active. Tím pádem mám místo pro dalšího člověka.
 
 ***
 

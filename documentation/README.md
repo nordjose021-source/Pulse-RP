@@ -1,4 +1,4 @@
-# Pravidla
+# Hlavní Pravidla
 
 ## 📘 PRAVIDLA PULSE RP
 
@@ -15,6 +15,7 @@
 * **1.6** Zákaz využití BunnyHop – skákání při běhu/jízdě na kole za účelem rychlejšího přesunu.
 * **1.7** Zákaz používání „combat-roll“ – kotouly při potyčkách
 * **1.8** Je zakázáno na ostrově San Andreas nosit full gier
+* **1.9** Každý člen jakékoliv frakce, legální nebo nelegální tak musí mít aktivní WhiteList
 
 ***
 
@@ -351,4 +352,12 @@ Poznávání hráčů lze eRPit v situaci kdy jste měli s druhou postavou delš
 
 ## PRAVIDLA KTERÉ SE ZKOUŠENÍ NA POHOVORU
 
-* 1-22 + 24, 25
+* 1-22 + 24, 25\
+  \
+  \
+  \
+  \
+  \
+  \
+  \
+  Last Update 1.12.2026
