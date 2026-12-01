@@ -347,6 +347,9 @@ Poznávání hráčů lze eRPit v situaci kdy jste měli s druhou postavou delš
   * **Výjimka:** Pokud pachatel trestného činu se rozhodne utéct na Cayo Perico, tak PD mají povoleno jet na Cayo Perico, ale musí erpit dostatečný fear.
 * **1.6** Území Cayo Perico nepatří Los Santos ani Mexiku. Ale tyto dva státy se domluvily mezi sebou, že jedna část bude Los Santos a druhá část Mexika. Na straně Los Santos (legální část) to nikdo nehlídá, ale na straně Mexika (nelegální část) to hlídá mexická armáda (tato armáda může udělit situační CK).
 * **1.7 Hacienda** – tato obrovská vila nemá majitele, ale není tak úplně opuštěná…
+*   **1.8** Zelená část značí legální stranu kde je nutné eRPit passive a červená nelegální stranu kde netřeba eRPit passive
+
+    <figure><img src=".gitbook/assets/cayo.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
