@@ -161,7 +161,7 @@ Je nutné erpit všechny věci, které máte u sebe.
 
 * Výjimku mají státní složky, mohou si zaerpit přes /me zabavuje vše.
 * Státní složky si mohou zaerpit v /do nebo /me dává veškeré vybavení do osobní skříňky.
-* Okrádání PD je povoleno pouze o jakoukoliv služební zbraň, tazer, pouta a obušek.
+* Okrádání PD není povoleno bez důvodu (za účelem obohacování)
 * Je zakázané okrádat jakéhokoliv hráče o klíče od domu.
 * Měli byste mít uzpůsobený outfit k vašemu inventáři.
 
